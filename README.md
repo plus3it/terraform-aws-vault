@@ -191,13 +191,13 @@ sync_policies:
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.12 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_archive"></a> [archive](#provider\_archive) | n/a |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 | <a name="provider_local"></a> [local](#provider\_local) | n/a |
@@ -207,7 +207,7 @@ sync_policies:
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [archive_file.pillar](https://registry.terraform.io/providers/hashicorp/archive/latest/docs/data-sources/file) | data source |
 | [archive_file.salt](https://registry.terraform.io/providers/hashicorp/archive/latest/docs/data-sources/file) | data source |
 | [aws_ami.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/ami) | data source |
@@ -221,7 +221,7 @@ sync_policies:
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_ami_owners"></a> [ami\_owners](#input\_ami\_owners) | (Required) Account id/alias of the AMI owners | `list(string)` | n/a | yes |
 | <a name="input_domain_name"></a> [domain\_name](#input\_domain\_name) | (Required) The domain name where vault url will be registered to. Example: domain.net | `string` | n/a | yes |
 | <a name="input_ec2_subnet_ids"></a> [ec2\_subnet\_ids](#input\_ec2\_subnet\_ids) | (Required) List of subnets where EC2 instances will be launched | `list(string)` | n/a | yes |
@@ -272,7 +272,7 @@ sync_policies:
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_vault_url"></a> [vault\_url](#output\_vault\_url) | URL to access Vault UI |
 
 <!-- END TFDOCS -->
